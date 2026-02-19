@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W SHOP - Create Account</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        }
+
+        body {
+            /* আপনার দেওয়া ব্যাকগ্রাউন্ড ইমেজ */
+            background: url('https://i.ibb.co/GvSRyxLn/cb40874b6f7d7c08835c60cf7485a20f.webp') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* রেজিস্ট্রেশন কার্ডকে স্বচ্ছ (Glassmorphism) করা হয়েছে */
+        .reg-card {
+            background: rgba(255, 255, 255, 0.1); /* সাদা রঙ মাত্র ১০% */
+            backdrop-filter: blur(12px); /* পেছনের ইমেজ হালকা ঘোলা কিন্তু দৃশ্যমান */
+            -webkit-backdrop-filter: blur(12px);
+            width: 100%;
+            max-width: 480px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+
+        /* উপরের নীল অংশটিকেও হালকা স্বচ্ছ করা হয়েছে */
+        .reg-header {
+            background-color: rgba(59, 130, 246, 0.8);
+            color: white;
+            padding: 18px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .reg-header h2 { font-size: 20px; font-weight: 500; }
+
+        .reg-body { padding: 35px; }
+        
+        .reg-body h1 {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 24px;
+            text-transform: uppercase;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+            display: inline-block;
+            width: 100%;
+            padding-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .form-row label {
+            width: 90px;
+            font-weight: 500;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .input-field { flex: 1; position: relative; }
+
+        .input-field input {
+            width: 100%;
+            padding: 11px 15px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+            outline: none;
+            font-size: 15px;
+            background: rgba(255, 255, 255, 0.2); /* ইনপুট বক্স স্বচ্ছ */
+            color: white;
+            transition: 0.3s;
+        }
+
+        .input-field input::placeholder { color: #eee; font-size: 13px; }
+
+        .input-field input:focus {
+            background: rgba(255, 255, 255, 0.3);
+            border-color: #3b82f6;
+        }
+
+        .input-field .eye-icon {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #ddd;
+            cursor: pointer;
+        }
+
+        .checkbox-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 15px 0 25px 0;
+            font-size: 14px;
+            color: #fff;
+            justify-content: center;
+        }
+
+        .reg-btn {
+            width: 100%;
+            padding: 14px;
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+        .reg-btn:hover { 
+            background-color: #2563eb; 
+            box-shadow: 0 5px 15px rgba(59, 130, 246, 0.4);
+        }
+
+        .reg-footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 14px;
+            color: #ddd;
+        }
+        .reg-footer a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="reg-card">
+        <div class="reg-header">
+            <h2>Create New Account</h2>
+            <i class="fa-solid fa-user-plus"></i>
+        </div>
+
+        <div class="reg-body">
+            <h1>REGISTRATION</h1>
+
+            <form action="home.html">
+                <div class="form-row">
+                    <label>Name</label>
+                    <div class="input-field">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label>Email</label>
+                    <div class="input-field">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label>Password</label>
+                    <div class="input-field">
+                        <input type="password" placeholder="Create Password" required>
+                        <i class="fa-regular fa-eye eye-icon"></i>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label>Confirm</label>
+                    <div class="input-field">
+                        <input type="password" placeholder="Confirm Password" required>
+                    </div>
+                </div>
+
+                <div class="checkbox-row">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to terms & conditions</label>
+                </div>
+
+                <button type="submit" class="reg-btn">REGISTER NOW</button>
+            </form>
+
+            <div class="reg-footer">
+                Already have an account? <a href="index.html">Login here</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

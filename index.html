@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureFlow Login</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Hind Siliguri', sans-serif; 
+        }
+
+        body { 
+            height: 100vh; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            /* ব্যাকগ্রাউন্ড ইমেজ সেটআপ */
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                        url('https://i.ibb.co/MDgVJ8TF/8a5a8467585ec9dcf7d4820b78d7351a.webp');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden; 
+        }
+
+        .login-card { 
+            background: rgba(255, 255, 255, 0.1); 
+            backdrop-filter: blur(15px); 
+            -webkit-backdrop-filter: blur(15px); 
+            padding: 50px 40px; 
+            border-radius: 25px; 
+            width: 420px; 
+            text-align: center; 
+            border: 1px solid rgba(255, 255, 255, 0.2); 
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5); 
+            color: #fff; 
+        }
+
+        .header h1 { 
+            font-size: 32px; 
+            margin-bottom: 5px; 
+            font-weight: 700;
+        }
+
+        .header p { 
+            font-size: 15px; 
+            margin-bottom: 25px; 
+            opacity: 0.9; 
+        }
+
+        .user-avatar { 
+            font-size: 70px; 
+            margin-bottom: 25px; 
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .input-box { 
+            position: relative; 
+            margin-bottom: 20px; 
+        }
+
+        .input-box input { 
+            width: 100%; 
+            padding: 14px 15px; 
+            padding-right: 45px; 
+            border-radius: 10px; 
+            border: none; 
+            outline: none; 
+            font-size: 16px; 
+            background: rgba(255, 255, 255, 0.95); 
+            color: #333; 
+        }
+
+        .input-box i { 
+            position: absolute; 
+            right: 15px; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            color: #555; 
+            font-size: 18px; 
+        }
+
+        .btn-login { 
+            width: 100%; 
+            padding: 12px; 
+            background: #2196F3; 
+            color: white; 
+            border: none; 
+            border-radius: 10px; 
+            font-size: 18px; 
+            font-weight: 600; 
+            cursor: pointer; 
+            transition: all 0.3s ease; 
+        }
+
+        .btn-login:hover { 
+            background: #1976D2; 
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.4);
+        }
+
+        .footer-links { 
+            margin-top: 25px; 
+            display: flex; 
+            justify-content: space-between; 
+            font-size: 14px; 
+        }
+
+        .footer-links a { 
+            color: #efefef; 
+            text-decoration: none; 
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover { 
+            text-decoration: underline; 
+            color: #fff;
+        }
+
+        .brand-logo { 
+            position: absolute; 
+            bottom: 30px; 
+            left: 30px; 
+            color: rgba(255, 255, 255, 0.6); 
+            display: flex; 
+            align-items: center; 
+            gap: 8px; 
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <div class="header">
+            <h1>স্বাগতম!</h1>
+            <p>আপনার অ্যাকাউন্টে লগইন করুন</p>
+        </div>
+
+        <div class="user-avatar">
+            <i class="fa-solid fa-circle-user"></i>
+        </div>
+
+        <form action="home.html">
+            <div class="input-box">
+                <input type="text" placeholder="ইউজারনেম" required>
+                <i class="fa-solid fa-user"></i>
+            </div>
+            
+            <div class="input-box">
+                <input type="password" placeholder="পাসওয়ার্ড" required>
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <button type="submit" class="btn-login">প্রবেশ করুন</button>
+        </form>
+
+        <div class="footer-links">
+            <a href="#">পাসওয়ার্ড ভুলে গেছেন?</a>
+            <a href="Signup2.html">নতুন অ্যাকাউন্ট তৈরি করুন</a>
+        </div>
+    </div>
+
+    <div class="brand-logo">
+        <i class="fa-solid fa-infinity"></i> 
+        <span>SecureFlow</span>
+    </div>
+
+</body>
+</html>
